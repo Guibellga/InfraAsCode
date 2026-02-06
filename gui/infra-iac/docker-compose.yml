@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  debian:
+    build: ./docker/debian
+    container_name: debian_ansible
+    ports:
+      - "2222:22"
+
+  ubuntu:
+    build: ./docker/ubuntu
+    container_name: ubuntu_ansible
+    ports:
+      - "2223:22"

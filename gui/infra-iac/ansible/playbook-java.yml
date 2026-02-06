@@ -1,0 +1,12 @@
+- name: Instalar Java no Debian
+  hosts: debian
+  become: yes
+  tasks:
+    - name: Atualizar pacotes
+      apt:
+        update_cache: yes
+
+    - name: Instalar OpenJDK
+      apt:
+        name: openjdk-17-jdk
+        state: present

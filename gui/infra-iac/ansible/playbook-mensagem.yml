@@ -1,0 +1,9 @@
+- name: Criar arquivo mensagem.txt no Ubuntu
+  hosts: ubuntu
+  become: yes
+  tasks:
+    - name: Criar arquivo com conteúdo
+      copy:
+        dest: /home/ansible/mensagem.txt
+        content: |
+          Infraestrutura como Código com Docker e Ansible
